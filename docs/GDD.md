@@ -83,3 +83,17 @@ All galleries, sheets, stamps, panels, notes and rules are original puzzle ficti
 - New interaction risk: a two-tap rectangle gesture must define single-cell placement unambiguously. Gate for Book 10 QA and Book 11: the tap grammar must be documented in manual, support and review notes, and exercised by automated pointer tests for 1x1, cancel and refusal.
 - Book 11 candidate must use a different puzzle family from Tents, Skyscraper, Mirror, Shikaku, Word, Path, Bridges, Sokoban, Nonogram and Slitherlink. Avoid reskinning Paper Mill's rectangle partition.
 - Book 11 acceptance gates: 100 percent unique-solution verification by an independent solver; automated rules suite above 30,000 assertions; full campaign solved by pointer smoke test; three capture sizes pass pointer sanity; all pages HTTP 200 before submission; review notes under 4,000 characters with the seven standard answers and a COMPLETE recording attachment.
+## 11. Cross-platform quality audit (Y8-derived, 2026-12-30)
+
+The Y8 review-quality gates were ported to Apple/Godot as `quality-gates-from-y8.md` and screened with `godot_quality_gate.py`.
+
+Baseline for 1.0 (already submitted; binary, screenshots and metadata stay untouched while WAITING_FOR_REVIEW):
+
+- PASS: first frame non-black (360x640 luma 54.4, 480x640 luma 48.3, near-black ratio 0.000); 14/14 store frames, 14/14 captures in each size, 12/12 web shots are hash-unique; SHEETS/NOTES counters and Daily Sheet present; Undo and Restart available; zero TODO/placeholder and zero non-ASCII in runtime/pages.
+- FAIL Q2 tap targets: all 24 `_button` rects in `scripts/main.gd` are 28-42 logical px high, below the 44 px minimum on the 360-wide base canvas (narrowest iOS 16 iPhone is 375 pt, scale 1.042). Fix the shared template for Book 11 and carry the fix into the next Paper Mill version.
+- FAIL Q3 contrast: `DIM` (#917b69) peaks at 4.33:1 on `BG`, below WCAG AA 4.5:1. Suggested replacement for the next version: #a8927e (5.85:1 on BG, 4.94:1 on PANEL).
+- FAIL Q5 first-run coaching: title copy explains the goal and BEGIN reaches the first sheet in one tap, but there is no automatic first-visit coach overlay. Add a one-time <=120-character rule card plus a two-corner demo in the next version.
+- GAP Q9 store order: `store/iphone-01.png` is a title poster frame; next version should lead with a real in-game frame showing the board and HUD, with the poster moved to frame 2 or later.
+- Optional: Undo/Restart already satisfy the rescue-tool gate; a Hint control that highlights one legal rectangle corner pair would help stuck players without auto-placing a cut.
+
+These items are accepted as Book 11 template gates and as the Paper Mill 1.1 improvement backlog; they are not applied to the in-review 1.0 binary.
