@@ -5,10 +5,17 @@
 - Book 10 of Compile Errors: Volume II
 - Version: 1.0
 - Bundle: com.lixing.compileerrorsthepapermill
-- App Apple ID: not yet assigned
-- App Store Connect status: not yet created
-- GitHub repo: pending push to lm203688/papermill
-- Pages: https://lm203688.github.io/papermill/ (pending)
+- SKU: papermill-ios-001
+- App Apple ID: 6853952528
+- Version ID: 66b501bc-85fb-4c2c-b88a-8bd45b9cacbe
+- Build 1 ID: c2b7be5f-cc62-4e14-8f89-be5b5c769174 (VALID, iOS 16.0)
+- Submission ID: 131cd3e6-a077-49ea-84f1-f559e42b7f10
+- Submission state: WAITING_FOR_REVIEW
+- Submitted date: 2026-12-30T03:56:56.816Z
+- App Store Connect version state: WAITING_FOR_REVIEW
+- GitHub repo: https://github.com/lm203688/papermill
+- Pages: https://lm203688.github.io/papermill/ (index, privacy and support return HTTP 200)
+- Public App Store page (after release): https://apps.apple.com/app/id6853952528
 
 ## Completed
 
@@ -18,14 +25,17 @@
 - Rules test: 40,374 checks, 0 fails.
 - UI smoke test: 1,851 checks, 0 fails, including all 90 sheets solved by pointer taps.
 - 14 captures at 360x640, 360x780 and 480x640 with pointer sanity pass; 8 iPhone and 6 iPad App Store frames; 1024x1024 icon; 12 web gallery images.
-- Static Pages index, privacy and support pages written with ASCII guard.
+- Static Pages index, privacy and support pages written with ASCII guard; local check passes and all three URLs return HTTP 200.
+- GitHub CI (run 52670696986) and Pages deployment (run 52670690647) succeeded.
+- ASC record created with English metadata, GAMES / GAMES_PUZZLE / GAMES_BOARD, 4+, USD 3.99, 175 territories with China mainland excluded, App Privacy published as no data collected, 14 screenshots COMPLETE, and review notes 3,724 characters.
+- Review demonstration recording (105 s, 720x1280, H.264) uploaded as an ASC review attachment and asset delivery state COMPLETE.
+- Xcode 27 signed archive, export and App Store Connect upload succeeded (run 52672858918); build 1 processed to VALID and was bound to version 1.0.
+- Review submission created and submitted; readback confirms WAITING_FOR_REVIEW.
 
 ## Next gates
 
-1. Run check_pages.py locally and fix any failure.
-2. Push to GitHub lm203688/papermill, enable Pages, run papermill-ci and verify three pages return HTTP 200.
-3. Register bundle ID and create the ASC app record, then metadata, price, 4+, privacy, availability, screenshots, build 1, review recording, review notes and submission.
-4. After READY_FOR_SALE, create the Windows local backup under the iOS games backup folder at Desktop/iOS backups/GameBackups/ThePaperMill (zip plus extracted project, excluding .git, .godot, build caches and all secrets), update backup manifest and checksum files, and calibrate the postmortem with real ASC data.
+1. Monitor App Store Connect review status for 1.0 (only report on state change or page errors).
+2. On READY_FOR_SALE, share https://apps.apple.com/app/id6853952528, create the Windows local backup at the standard iOS game backup directory under Desktop (ThePaperMill subfolder; zip plus extracted project, excluding .git, .godot, build caches and all secrets), update the backup manifest and checksum files, and calibrate the postmortem with real ASC data.
 
 ## Constraints
 
