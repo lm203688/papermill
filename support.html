@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
+<title>Support - The Paper Mill</title>
+<style>
+  @font-face { font-family:"Gallery Lato"; src:url("web/fonts/Lato-Regular.ttf") format("truetype"); font-weight:400; font-display:swap; }
+  @font-face { font-family:"Gallery Lato"; src:url("web/fonts/Lato-Bold.ttf") format("truetype"); font-weight:700 900; font-display:swap; }
+  @font-face { font-family:"Gallery Mono"; src:url("web/fonts/ShareTechMono-Regular.ttf") format("truetype"); font-weight:400; font-display:swap; }
+  :root { --bg:#1b110b; --panel:rgba(54,37,27,.92); --line:rgba(130,96,67,.95); --gold:#e8b060; --gold-hi:#ffe0a0; --brass:#bd8950; --paper:#f0e2c3; --sage:#b7d2b2; --red:#e37761; --text:#f5ead5; --muted:#c4ad96; --dim:#917b69; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(700px 420px at 82% 0%, rgba(232,176,96,.15), transparent 65%), radial-gradient(600px 420px at 4% 30%, rgba(196,92,72,.11), transparent 65%), linear-gradient(180deg,#170e09,#332116 55%,#170e09); color:var(--text); font-family:"Gallery Lato",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.7; }
+  a { color:var(--gold); text-decoration:none; } a:hover { text-decoration:underline; }
+  .wrap { max-width:880px; margin:0 auto; padding:0 22px; }
+  header { border-bottom:1px solid var(--line); background:rgba(23,14,9,.9); }
+  header .wrap { display:flex; align-items:center; gap:14px; min-height:62px; flex-wrap:wrap; }
+  .brand { display:flex; align-items:center; gap:10px; font-family:"Gallery Mono",monospace; font-weight:400; letter-spacing:.06em; color:var(--text); }
+  .brand img { width:36px; height:36px; border-radius:9px; border:1px solid var(--line); }
+  .brand small { display:block; font-size:9px; letter-spacing:.2em; color:var(--sage); }
+  header nav { margin-left:auto; display:flex; gap:18px; font-family:"Gallery Mono",monospace; font-size:12px; letter-spacing:.08em; text-transform:uppercase; }
+  header nav a { color:var(--muted); } header nav a:hover { color:var(--gold); }
+  main { padding:52px 0 64px; }
+  .eyebrow { font-family:"Gallery Mono",monospace; font-size:12px; letter-spacing:.2em; text-transform:uppercase; color:var(--sage); }
+  h1 { margin:8px 0 6px; font-size:clamp(38px,6vw,58px); line-height:1.02; font-weight:900; color:#fff4de; }
+  .lede { font-size:18px; color:#efdfca; margin:0 0 24px; }
+  .contact { border:1px solid rgba(232,176,96,.6); background:linear-gradient(135deg, rgba(232,176,96,.11), rgba(54,37,27,.88)); padding:20px 24px; margin:0 0 24px; }
+  .contact b { display:block; font-family:"Gallery Mono",monospace; font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--gold); margin-bottom:4px; }
+  .contact a { font-size:22px; font-weight:800; }
+  .contact p { margin:8px 0 0; color:var(--muted); font-size:15px; }
+  .faq { border:1px solid var(--line); background:var(--panel); padding:20px 24px; margin:0 0 14px; position:relative; }
+  .faq::before { content:attr(data-q); position:absolute; right:18px; top:18px; font-family:"Gallery Mono",monospace; font-size:11px; color:var(--dim); letter-spacing:.1em; }
+  .faq h2 { margin:0 0 8px; font-size:20px; color:#fff4de; padding-right:56px; }
+  .faq p { margin:0 0 10px; color:#efdfca; } .faq p:last-child { margin-bottom:0; }
+  .faq ul { margin:6px 0 10px; padding-left:20px; color:#efdfca; } .faq li { margin-bottom:6px; } .faq li b { color:var(--gold-hi); }
+  footer { border-top:1px solid var(--line); padding:24px 0 38px; color:var(--muted); font-size:14px; }
+  footer .wrap { display:flex; flex-wrap:wrap; gap:10px 20px; justify-content:space-between; }
+  footer a { color:#f7ead5; font-weight:600; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="index.html"><img src="web/icon.png" alt="The Paper Mill icon"><span>THE PAPER MILL<small>COMPILE ERRORS / VOLUME II</small></span></a>
+  <nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+<main><div class="wrap">
+  <div class="eyebrow">Support</div>
+  <h1>Read the stamps. Cut the panels. Cover the sheet.</h1>
+  <p class="lede">The Paper Mill is a solo offline sheet-cutting puzzle. If a sheet looks stuck or a tap does not cut the panel you expected, start here. Every rule is also one tap away in HOW TO PLAY inside the game.</p>
+
+  <div class="contact">
+    <b>Email support</b>
+    <a href="mailto:lm203688@gmail.com">lm203688@gmail.com</a>
+    <p>Please include your iPhone or iPad model, iOS version, the sheet number or daily date, and a short description of what happened. We usually reply within two business days.</p>
+  </div>
+
+  <div class="faq" data-q="01"><h2>How do I play a sheet?</h2>
+    <p>Each sheet is a square grid of paper cells with a handful of stamped numbers. Cut the whole sheet into axis-aligned rectangles so that every rectangle contains exactly one stamp, the rectangle's width times its height equals that stamp, and no two rectangles overlap or leave a gap. The sheet closes when every cell is covered by legal panels.</p>
+  </div>
+  <div class="faq" data-q="02"><h2>How do I cut a panel?</h2>
+    <p>Tap one corner cell, then tap the opposite corner cell of the rectangle you want. The two cells define the rectangle, including both corners. For a one-square panel whose stamp is 1, tap that lone stamp twice. To clear a selected corner before choosing the second one, tap the same cell again (except on an unplaced 1-stamp cell, where a second tap cuts the one-square panel).</p>
+  </div>
+  <div class="faq" data-q="03"><h2>Why was my rectangle refused?</h2>
+    <p>A cut is refused if the rectangle is outside the sheet, overlaps a panel already placed, contains no stamp, contains more than one stamp, or its width times its height does not equal the stamp inside it. The message line beneath the sheet names the reason: OUTSIDE THE SHEET, OVERLAPS A CUT, NEEDS ONE STAMP or WRONG PANEL AREA. A refused cut changes no panel on the sheet, but it still costs one turn. Tap the selected first corner again to clear it and try another shape.</p>
+  </div>
+  <div class="faq" data-q="04"><h2>What are turns, par and the sheet budget?</h2>
+    <p>Each attempted cut - a second corner tap that defines a rectangle - costs one turn, whether the cut is placed or refused. Par equals the number of stamps on the sheet, because a clean partition places exactly one panel per stamp and never needs a refused cut. Every sheet gives eight spare turns beyond par, so the budget is par plus eight. The top bar shows CUTS used out of the budget and PAR. UNDO lifts the last placed panel and removes its turn, but refused cuts already spent stay counted. RESTART resets the sheet to a clean opening with zero turns. If the counter reaches the budget before the sheet closes, the board reads CUTS SPENT; tap UNDO if a panel was placed or RESTART.</p>
+  </div>
+  <div class="faq" data-q="05"><h2>What is the difference between CLEAN CUT, STEADY CUT and LATE CUT?</h2>
+    <p>Closing the sheet in exactly par turns earns CLEAN CUT. Closing within four extra turns over par earns STEADY CUT. Closing anywhere else inside the budget earns LATE CUT. You can replay any sheet from its cleared view and a better rating replaces the old one.</p>
+  </div>
+  <div class="faq" data-q="06"><h2>How many sheets, galleries and mill notes are there?</h2>
+    <p>There are 90 campaign sheets across six galleries of fifteen: <b>The Cooling Deck</b> (4x4, 5-6 cuts), <b>The Ink Room</b> (5x5, 6-8 cuts), <b>The Cutter's Row</b> (5-6 grid, 8-9 cuts), <b>The Press Hall</b> (6x6, 9-11 cuts), <b>The Drying Loft</b> (6-7 grid, 11-12 cuts) and <b>The Paper Mill</b> (7x7, 12-14 cuts). The eight mill notes are <b>The First Stamp</b>, <b>The Single Stamp</b>, <b>The Full Sheet</b>, <b>The Edge First</b>, <b>The Larger Sheet</b>, <b>The Spare Corner</b>, <b>The Evening Press</b> and <b>The Paper Mill</b>.</p>
+  </div>
+  <div class="faq" data-q="07"><h2>What does the Mill Notes screen do?</h2>
+    <p>Clearing the first sheet of each gallery files that gallery's note. Sheets 7 and 14 in the first gallery file The Spare Corner and The Evening Press, so the full set of eight is reachable inside the campaign. A note file records the note name, the rule and a short field note. Locked cards are dimmed and ignore taps.</p>
+  </div>
+  <div class="faq" data-q="08"><h2>What is the Daily Sheet?</h2>
+    <p>One seeded sheet for each calendar date, the same for every player. All 366 dates of the year, including 29 February, each have their own board and unique partition. It uses the same rules as the campaign. Closing it stores the best rating you have earned that date; there is no streak, no timer and no penalty for missing a day. Open it from the title screen at any time to see your stored result or replay it.</p>
+  </div>
+  <div class="faq" data-q="09"><h2>Are these real mills or real papermaking advice?</h2>
+    <p>No. Every gallery, sheet, stamp, panel, note and rule in The Paper Mill is original puzzle fiction written for the game. The sheets are made-up grid puzzles, not diagrams of a real paper mill, cutting machine or workshop process, and nothing in the game is advice about papermaking, cutting machinery, workshop practice or safety. No real mill, company, person, event or document is referenced.</p>
+  </div>
+  <div class="faq" data-q="10"><h2>Does the game need an internet connection or an account?</h2>
+    <p>No. The Paper Mill is fully offline. It has no ads, no in-app purchases, no subscriptions and no account. Progress is stored in one local file on your device, and SETTINGS lets you erase it after a second confirming tap. You can also switch the synthesized sound effects on or off in SETTINGS. Deleting and reinstalling the app also resets progress to a clean profile.</p>
+  </div>
+  <div class="faq" data-q="11"><h2>Accessibility and readability</h2>
+    <p>Every state is readable without colour alone: red double-ring stamps show the number and stay visible above placed panels, each placed panel carries a distinct muted tint, a double ink border and corner tick marks, the selected corner has a gold outline and corner brackets, and refused cuts show a named text reason. Sound is optional. The layout reflows for tall phones and tablets.</p>
+  </div>
+  <div class="faq" data-q="12"><h2>I think a sheet cannot be solved, or my progress did not save. What should I do?</h2>
+    <p>Every campaign sheet and every daily sheet was built with a stored partition and is independently checked by an exact-cover search; a sheet enters the game only when exactly one rectangle partition matches every stamp and area rule. Before each build the rule engine is re-checked by more than 40,000 automated rule assertions, the interface passes more than 1,800 automated UI checks, and the full 90-sheet campaign is solved end-to-end in the automated UI test. If a sheet looks impossible, first tap RESTART to open its original sheet, then work from stamps near edges and corners and from pockets that only one stamp can fill. If it still fails, email the sheet number or daily date, a screenshot and your device details.</p>
+  </div>
+</div></main>
+<footer><div class="wrap"><span>&copy; 2026 The Paper Mill / Compile Errors: Volume II</span><span><a href="index.html">Home</a> / <a href="privacy.html">Privacy</a> / <a href="mailto:lm203688@gmail.com">lm203688@gmail.com</a></span></div></footer>
+</body>
+</html>
